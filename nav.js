@@ -25,15 +25,17 @@
     onScroll();
   }
 
-  // Mobile floating "Topics & Sources" drawer toggle
+  // Mobile floating "Topics & Sources" drawer toggle (localized via data attributes)
   var fab = document.getElementById('mobileFab');
   var panel = document.querySelector('.right-panel');
   var backdrop = document.getElementById('drawerBackdrop');
+  var openLabel = (fab && fab.getAttribute('data-open-label')) || (fab && fab.textContent) || '☰ Topics & Sources';
+  var closeLabel = (fab && fab.getAttribute('data-close-label')) || '✕ Close';
 
   function closeDrawer() {
     if (panel) panel.classList.remove('drawer-open');
     if (backdrop) backdrop.classList.remove('open');
-    if (fab) fab.textContent = '☰ Topics & Sources';
+    if (fab) fab.textContent = openLabel;
   }
 
   if (fab && panel && backdrop) {
@@ -44,7 +46,7 @@
       } else {
         panel.classList.add('drawer-open');
         backdrop.classList.add('open');
-        fab.textContent = '✕ Close Menu';
+        fab.textContent = closeLabel;
       }
     });
     backdrop.addEventListener('click', closeDrawer);

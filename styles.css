@@ -113,6 +113,91 @@ h1, h2, h3, h4 {
   color: #ffffff;
   border-color: var(--theme-dark-1);
 }
+.m-pill.lang-pill {
+  background: #fef3c7;
+  border-color: #f59e0b;
+  color: #78350f;
+  font-weight: 700;
+}
+
+/* HERO TOP ROW & LANGUAGE BUTTON */
+.hero-top-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+.hero-top-bar .breadcrumb {
+  margin-bottom: 0;
+}
+.lang-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  padding: 0.34rem 0.88rem;
+  font-size: 0.84rem;
+  font-weight: 700;
+  transition: background 0.15s;
+}
+.lang-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+  text-decoration: none;
+}
+
+.lang-panel-row {
+  display: flex;
+  gap: 0.45rem;
+}
+.lang-choice {
+  flex: 1;
+  text-align: center;
+  padding: 0.42rem 0.55rem;
+  border-radius: 7px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+}
+.lang-choice:hover {
+  background: var(--subtle);
+  text-decoration: none;
+}
+.lang-choice.current {
+  background: var(--theme-dark-1);
+  color: #ffffff;
+  border-color: var(--theme-dark-1);
+}
+
+/* TAMIL & INDIC SCRIPT TYPOGRAPHY REFINEMENTS */
+:lang(ta) body {
+  font-family: "Nirmala UI", "Noto Sans Tamil", "InaiMathi", "Tamil Sangam MN", "Latha", system-ui, sans-serif;
+  line-height: 1.82;
+}
+:lang(ta) h1, :lang(ta) h2, :lang(ta) h3, :lang(ta) h4 {
+  font-family: "Nirmala UI", "Noto Sans Tamil", "InaiMathi", "Tamil Sangam MN", Georgia, serif;
+  line-height: 1.42;
+}
+:lang(ta) .kicker,
+:lang(ta) .panel-title,
+:lang(ta) .topic-num,
+:lang(ta) .verified-label,
+:lang(ta) .chip,
+:lang(ta) .col h4,
+:lang(ta) .card-question,
+:lang(ta) .badge-active {
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+:lang(ta) .hero h1 {
+  font-size: 2.05rem;
+}
 
 /* HERO BANNER */
 .hero {
